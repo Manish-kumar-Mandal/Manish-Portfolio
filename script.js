@@ -48,7 +48,7 @@ if (header && menuToggle && mainNav) {
 }
 
 const staggeredRevealItems = document.querySelectorAll(
-    ".box, .info-card, .about-card, .drive-card, .journey-card, .stat-box, .about-quote, .creative-grid .skill-card, .project-card, .contact-card"
+    ".box, .info-card, .about-card, .drive-card, .journey-card, .stat-box, .about-quote, .project-card, .contact-card"
 );
 
 staggeredRevealItems.forEach((item, index) => {

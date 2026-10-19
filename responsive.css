@@ -234,9 +234,8 @@ main {
     font-size: clamp(1.75rem, 3vw, 2.8rem);
 }
 
-.skills-grid,
-.creative-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+.skills-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: clamp(14px, 2vw, 25px);
 }
 
@@ -464,8 +463,7 @@ main {
         grid-row: 1;
     }
 
-    .skills-grid,
-    .creative-grid {
+    .skills-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
@@ -832,27 +830,18 @@ main {
         font-size: clamp(1.8rem, 8vw, 2.5rem);
     }
 
-    .skills-grid,
-    .creative-grid {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 14px;
+    .skills-grid {
+        gap: 12px;
     }
 
     .skill-card {
-        padding: 22px;
-        border-radius: 18px;
+        min-height: 144px;
+        padding: 16px 10px;
+        border-radius: 16px;
     }
 
     .skill-card h3 {
-        font-size: 1.25rem;
-    }
-
-    .skill-card p {
-        font-size: .9rem;
-    }
-
-    .creative-section {
-        margin-top: 42px;
+        font-size: .95rem;
     }
 
     .projects {
