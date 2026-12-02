@@ -38,6 +38,9 @@
             <img src="assets/images/logo.png" alt="">
             <h2>MANISH KUMAR</h2>
         </div>
+        <a class="mobile-home-button" href="#home" aria-label="Go to home" title="Home">
+            <i class="fa-solid fa-house" aria-hidden="true"></i>
+        </a>
         <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
             aria-controls="main-nav">
             <span></span>
@@ -46,7 +49,7 @@
         </button>
         <nav id="main-nav">
             <ul>
-                <li><a href="#">Home</a></li>
+                <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
@@ -60,7 +63,7 @@
             </a>
         </nav>
     </header>
-    <main>
+    <main id="home">
         <section class="banner-details" data-aos="fade-up" data-aos-duration="900">
             <div class="left" data-aos="fade-right" data-aos-delay="60">
                 <span class="hello"> 👋 Hello, I'm </span>
@@ -671,27 +674,33 @@
                 </div>
             </article>
 
-            <article class="project-card upcoming-card" data-aos="fade-up" data-aos-delay="120">
-                <div class="project-preview upcoming-preview" aria-label="Next project is in progress">
-                    <div class="upcoming-indicator">
-                        <span class="upcoming-icon"><i class="fa-solid fa-hourglass-half"></i></span>
-                        <span>PROJECT 04</span>
-                        <strong>Under Process</strong>
-                        <span class="upcoming-progress"><i></i></span>
-                    </div>
+            <article class="project-card sync-card" data-aos="fade-up" data-aos-delay="120">
+                <div class="project-preview sync-preview">
+                    <img class="sync-screenshot" src="assets/images/sync-music-homepage.png" loading="lazy"
+                        alt="Sync Music home screen showing song search, featured songs, artists, favorites, and the Up Next queue">
                 </div>
 
                 <div class="project-content">
                     <div class="project-title-row">
                         <div>
-                            <span class="project-type"><i class="fa-solid fa-spinner"></i> CURRENTLY BUILDING</span>
-                            <h3>Coming Soon</h3>
+                            <span class="project-type"><i class="fa-solid fa-music"></i> MUSIC DISCOVERY</span>
+                            <h3>Sync Music</h3>
                         </div>
                         <span class="project-number">04</span>
                     </div>
-                    <p>This project is currently in progress. More details will be shared once it is ready.</p>
+                    <p>Discover and search songs, browse artists, save favorites, and keep your upcoming tracks
+                        organized in a personal listening queue.</p>
+                    <div class="project-tech" aria-label="Sync Music features">
+                        <span>Song Search</span><span>Artists</span><span>Favorites</span><span>Queue</span>
+                    </div>
                     <div class="project-footer">
-                        <span><i class="fa-solid fa-circle-notch"></i> Stay tuned for updates</span>
+                        <span><i class="fa-solid fa-circle-check"></i> Music discovery platform</span>
+                        <div class="project-actions">
+                            <a class="project-action" href="https://sync-musicon.vercel.app/"
+                                target="_blank" rel="noopener noreferrer" aria-label="View Sync Music live website">
+                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live
+                            </a>
+                        </div>
                     </div>
                 </div>
             </article>
@@ -801,6 +810,81 @@
                 </figure>
             </div>
         </div>
+
+        <article class="internship-card ambassador-card">
+            <div class="internship-details">
+                <div class="internship-meta">
+                    <span class="internship-status"><i class="fa-solid fa-circle-check"></i> SELECTED IN GOOGLE AMBASSADOR· 2026</span>
+                    <span class="internship-duration"><i class="fa-solid fa-award"></i> BRONZE BADGE · NOVEMBER</span>
+                </div>
+                <h3>Google Student Ambassador</h3>
+                <h4>Google Student Ambassador Program 2026</h4>
+                <p class="internship-date"><i class="fa-regular fa-calendar"></i> November 2026 <span>·</span> GID 14786</p>
+                <p class="internship-description">
+                    Selected to join a nationwide community of student leaders and changemakers representing Gemini
+                    on campus. I look forward to helping fellow students explore Gemini, sharing practical AI learning,
+                    and supporting student-focused campus initiatives.
+                </p>
+
+                <div class="internship-tech" aria-label="Ambassador program highlights">
+                    <span>Gemini</span>
+                    <span>Student Community</span>
+                    <span>Campus Initiatives</span>
+                </div>
+
+                <div class="internship-mentor">
+                    <span class="mentor-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                    <span><small>CURRENT MILESTONE</small><strong>Bronze · The Spark</strong></span>
+                </div>
+            </div>
+
+            <div class="award-gallery ambassador-gallery">
+                <figure class="award-photo-card">
+                    <div class="award-photo-frame">
+                        <a class="award-image-link" href="assets/images/google-student-ambassador-badge.png"
+                            target="_blank" rel="noopener noreferrer" aria-label="Open the full-size November ambassador badge">
+                            <img src="assets/images/google-student-ambassador-badge.png"
+                                alt="Google Gemini Student Ambassador 2026 badge for Manish, GID 14786, showing the November Bronze – The Spark milestone"
+                                loading="lazy">
+                        </a>
+                    </div>
+                    <figcaption>
+                        <i class="fa-solid fa-award"></i>
+                        <span>November badge · Bronze – The Spark</span>
+                    </figcaption>
+                </figure>
+
+                <figure class="award-photo-card">
+                    <div class="award-photo-frame">
+                        <a class="award-image-link" href="assets/images/google-student-ambassador-welcome.png"
+                            target="_blank" rel="noopener noreferrer" aria-label="Open the full-size program welcome email">
+                            <img src="assets/images/google-student-ambassador-welcome.png"
+                                alt="Welcome email confirming Manish's place in the Google Student Ambassador Program 2026"
+                                loading="lazy">
+                        </a>
+                    </div>
+                    <figcaption>
+                        <i class="fa-regular fa-envelope"></i>
+                        <span>Program welcome</span>
+                    </figcaption>
+                </figure>
+
+                <figure class="award-photo-card">
+                    <div class="award-photo-frame">
+                        <a class="award-image-link" href="assets/images/google-student-ambassador-milestone.png"
+                            target="_blank" rel="noopener noreferrer" aria-label="Open the full-size ambassador milestone graphic">
+                            <img src="assets/images/google-student-ambassador-milestone.png"
+                                alt="Personal milestone graphic celebrating Manish's Google Student Ambassador 2026 role"
+                                loading="lazy">
+                        </a>
+                    </div>
+                    <figcaption>
+                        <i class="fa-solid fa-star"></i>
+                        <span>A milestone in my student journey</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </article>
     </section>
 
     <section class="certificates" id="certificates">
@@ -1249,15 +1333,6 @@
     </footer>
 
     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-    <script>
-        AOS.init({
-            duration: 650,
-            once: false,
-            mirror: true,
-            offset: 50,
-            easing: 'ease-out-cubic'
-        });
-    </script>
     <script src="script.js" defer></script>
 </body>
 
