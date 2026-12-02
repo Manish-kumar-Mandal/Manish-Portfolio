@@ -54,6 +54,10 @@ header nav ul {
     display: none;
 }
 
+.mobile-home-button {
+    display: none;
+}
+
 main {
     min-height: 0;
     padding: clamp(118px, 13vh, 150px) 8% 70px;
@@ -571,6 +575,10 @@ main {
         scroll-padding-top: 76px;
     }
 
+    body[data-mobile-section] > [hidden] {
+        display: none !important;
+    }
+
     header {
         min-height: 68px;
         padding: 10px 5%;
@@ -592,6 +600,26 @@ main {
         width: 42px;
         height: 42px;
         flex-basis: 42px;
+    }
+
+    .mobile-home-button {
+        width: 42px;
+        height: 42px;
+        flex: 0 0 42px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid rgba(255, 255, 255, .14);
+        border-radius: 13px;
+        background: rgba(18, 19, 29, .96);
+        color: #fff;
+        font-size: 15px;
+        text-decoration: none;
+    }
+
+    .mobile-home-button:focus-visible {
+        outline: 2px solid #bc83f3;
+        outline-offset: 3px;
     }
 
     header nav {
@@ -977,6 +1005,11 @@ main {
     }
 
     .award-photo-frame {
+        height: clamp(240px, 75vw, 330px);
+    }
+
+    .ambassador-gallery .award-photo-frame,
+    .ambassador-gallery .award-photo-card:last-child .award-photo-frame {
         height: clamp(240px, 75vw, 330px);
     }
 
